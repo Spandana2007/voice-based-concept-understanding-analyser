@@ -2,3 +2,5 @@ streamlit
 google-generativeai
 SpeechRecognition
 python-dotenv
+reportlab
+streamlit-mic-recorder
